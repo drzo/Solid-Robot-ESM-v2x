@@ -1,0 +1,2374 @@
+{
+  "nodes": [
+    {
+      "id": "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+      "type": "ConceptNode",
+      "name": "Miku",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 1
+    },
+    {
+      "id": "7c2355c1-6393-473a-84f2-b6508fc3ddba",
+      "type": "PredicateNode",
+      "name": "IsAgent",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1b6c9ac5-8388-40c1-ab81-821c644e67aa",
+      "type": "ConceptNode",
+      "name": "language",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "a6eae38e-e1f7-435c-9460-8b69b2dfebe8",
+      "type": "ConceptNode",
+      "name": "creative",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "e1281cff-171a-4489-b1be-3bb952ef4410",
+      "type": "PredicateNode",
+      "name": "HasSpecialization",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "5340f8c6-6a40-41a6-88d3-e2e2d4aeb97b",
+      "type": "PredicateNode",
+      "name": "HasPersonality",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+      "type": "PredicateNode",
+      "name": "HasSkill",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "44413eb3-9c97-4cab-a5a4-f8c4187a9773",
+      "type": "ConceptNode",
+      "name": "reasoning",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "336541fe-9e8b-487b-854f-a8970fd8458e",
+      "type": "NumberNode",
+      "name": "1",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "eb1e7386-5732-4407-9cf3-d0efedae061c",
+      "type": "ConceptNode",
+      "name": "perception",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "f78dd342-7c1f-4809-9fe0-312d4437e430",
+      "type": "NumberNode",
+      "name": "3",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "8cfae804-0525-43c0-955b-1be93281a078",
+      "type": "ConceptNode",
+      "name": "patternRecognition",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "0df1e392-ded8-4e81-a062-928a79188f2f",
+      "type": "ConceptNode",
+      "name": "embodiment",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "dfd43313-07ec-4e92-a47f-672841670d97",
+      "type": "ConceptNode",
+      "name": "creativity",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "23e74c2c-962d-445e-9ef2-3837e547dfbe",
+      "type": "NumberNode",
+      "name": "4",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "34e3290d-73b3-490c-b005-1992a5d706de",
+      "type": "ConceptNode",
+      "name": "planning",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "b8b17e25-9d6b-41e0-b70f-576179a993df",
+      "type": "ConceptNode",
+      "name": "Kuro",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 1
+    },
+    {
+      "id": "fb30eb68-efe0-4131-84d7-d2d040f8e1a4",
+      "type": "ConceptNode",
+      "name": "analytical",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8",
+      "type": "NumberNode",
+      "name": "2",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+      "type": "ConceptNode",
+      "name": "Hana",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 1
+    },
+    {
+      "id": "6ee475a9-1764-420f-849f-439a095bad21",
+      "type": "ConceptNode",
+      "name": "curious",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "a161e635-310e-4c47-aba6-084d25816747",
+      "type": "ConceptNode",
+      "name": "Aki",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 1
+    },
+    {
+      "id": "3288674d-f839-4016-9a48-874c5e624353",
+      "type": "ConceptNode",
+      "name": "pattern-recognition",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1a5d1d48-25ca-401d-93c4-4c4d2c962077",
+      "type": "ConceptNode",
+      "name": "logical",
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    }
+  ],
+  "links": [
+    {
+      "id": "cf8bfe68-9932-4cd5-8c52-9d63976c3459",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "605b7591-a5c4-4748-8c28-81f61a287761",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "7c2355c1-6393-473a-84f2-b6508fc3ddba",
+        "cf8bfe68-9932-4cd5-8c52-9d63976c3459"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "d8833340-1420-407b-9e71-76b575cb7a7d",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "1b6c9ac5-8388-40c1-ab81-821c644e67aa"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "946b14a3-9b93-4f6f-a811-640fe0b3edf8",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "e1281cff-171a-4489-b1be-3bb952ef4410",
+        "d8833340-1420-407b-9e71-76b575cb7a7d"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "2c1fcce7-84a6-4b74-8463-fdb966dee5b6",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "a6eae38e-e1f7-435c-9460-8b69b2dfebe8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "bbd3dc84-3c9b-4e1d-b502-f8182d5c2c0a",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "5340f8c6-6a40-41a6-88d3-e2e2d4aeb97b",
+        "2c1fcce7-84a6-4b74-8463-fdb966dee5b6"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "a3e94318-dd58-420a-a8c4-05712b79d2c3",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "44413eb3-9c97-4cab-a5a4-f8c4187a9773",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "cf8743b7-acd3-41d1-bfe9-925100a190ec",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "a3e94318-dd58-420a-a8c4-05712b79d2c3"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "ed546484-5703-4b7b-8c08-31cc77df316d",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "eb1e7386-5732-4407-9cf3-d0efedae061c",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "f8ec3f38-cf03-486b-84ae-243f76ec3119",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "ed546484-5703-4b7b-8c08-31cc77df316d"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "6c649831-6710-43e4-b686-d45c72d6446f",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "1b6c9ac5-8388-40c1-ab81-821c644e67aa",
+        "f78dd342-7c1f-4809-9fe0-312d4437e430"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "3a4516f8-efdd-46ab-9c9d-bf3c9ce4382c",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "6c649831-6710-43e4-b686-d45c72d6446f"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "4a642747-6556-4ada-a423-e9d60ac6e3ea",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "8cfae804-0525-43c0-955b-1be93281a078",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "130519bd-9f8c-482c-b58c-ba922c524f2d",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "4a642747-6556-4ada-a423-e9d60ac6e3ea"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1c4c2680-5991-4dd5-bede-b27cdcf2c218",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "0df1e392-ded8-4e81-a062-928a79188f2f",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "9048d207-c0ff-4026-95e2-ba455fbb9e76",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "1c4c2680-5991-4dd5-bede-b27cdcf2c218"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "15a0dc7e-d3a2-4914-9f07-26726b240e80",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "dfd43313-07ec-4e92-a47f-672841670d97",
+        "23e74c2c-962d-445e-9ef2-3837e547dfbe"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "7c2f7123-136b-4226-8cb2-fe28ae77622c",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "15a0dc7e-d3a2-4914-9f07-26726b240e80"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "3e11abea-31cc-4666-a591-95ccc0820cc4",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "34e3290d-73b3-490c-b005-1992a5d706de",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "65da12ca-ebaf-44b7-97e7-2baa75d065de",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "3e11abea-31cc-4666-a591-95ccc0820cc4"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "cf50a737-2b75-4284-b888-0c7e61f4f768",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "2e554484-962a-4ade-bc93-04d370334b6a",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "7c2355c1-6393-473a-84f2-b6508fc3ddba",
+        "cf50a737-2b75-4284-b888-0c7e61f4f768"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "90e35090-d3bd-454f-88d6-15bc6f446ba4",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "44413eb3-9c97-4cab-a5a4-f8c4187a9773"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "bfbabac9-34c9-4efd-8b57-a6560b86c343",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "e1281cff-171a-4489-b1be-3bb952ef4410",
+        "90e35090-d3bd-454f-88d6-15bc6f446ba4"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "ce6303fb-5c9a-44a6-bc48-9d9f46ce90c7",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "fb30eb68-efe0-4131-84d7-d2d040f8e1a4"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "54a278f3-c087-4941-b290-fe2d865b3ee3",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "5340f8c6-6a40-41a6-88d3-e2e2d4aeb97b",
+        "ce6303fb-5c9a-44a6-bc48-9d9f46ce90c7"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "ee76c8ac-f237-48a4-b997-b8d0fc052b93",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "44413eb3-9c97-4cab-a5a4-f8c4187a9773",
+        "23e74c2c-962d-445e-9ef2-3837e547dfbe"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "aa98f1c2-ef47-48e8-be73-b8abf0e9b7f0",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "ee76c8ac-f237-48a4-b997-b8d0fc052b93"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "62cffd77-3df2-4074-bae9-303c29bd7ae9",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "eb1e7386-5732-4407-9cf3-d0efedae061c",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "48c75cae-d442-41e6-9119-3ed7c3d08b0a",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "62cffd77-3df2-4074-bae9-303c29bd7ae9"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "5a945937-d3cf-4c21-b315-35436ceeeeeb",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "1b6c9ac5-8388-40c1-ab81-821c644e67aa",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "52c3a3ea-e3e3-4303-88ff-99cd039042de",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "5a945937-d3cf-4c21-b315-35436ceeeeeb"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "23ac5b3a-9c32-4ab2-bdd5-5e4b61fe0a9e",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "8cfae804-0525-43c0-955b-1be93281a078",
+        "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "72631cf1-1321-4187-b638-ec060c311a78",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "23ac5b3a-9c32-4ab2-bdd5-5e4b61fe0a9e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "705f6b47-d2b6-46ef-881f-1bebe47ced0b",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "0df1e392-ded8-4e81-a062-928a79188f2f",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "98aad98c-6d1e-4ae6-bd03-4d12748162ef",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "705f6b47-d2b6-46ef-881f-1bebe47ced0b"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "db66211b-342d-464d-81d7-276d5c92ab55",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "dfd43313-07ec-4e92-a47f-672841670d97",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "407bc1a7-854f-4cc9-8962-b3c29ec46e3a",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "db66211b-342d-464d-81d7-276d5c92ab55"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "03c7ab09-d4c1-41bb-87c7-5dc170a2d6e1",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "34e3290d-73b3-490c-b005-1992a5d706de",
+        "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "4f6f7835-f116-40e3-a07a-2c1bcba2db30",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "03c7ab09-d4c1-41bb-87c7-5dc170a2d6e1"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "52611d62-c237-4740-a2df-f2567761c1c9",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "8c83b46c-432c-4494-9d51-693864d28aed",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "7c2355c1-6393-473a-84f2-b6508fc3ddba",
+        "52611d62-c237-4740-a2df-f2567761c1c9"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "0216aa38-9c16-4d50-bcea-3dc02d6dd149",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "eb1e7386-5732-4407-9cf3-d0efedae061c"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "265f366d-3b08-4b4f-a780-89f5a4f57cda",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "e1281cff-171a-4489-b1be-3bb952ef4410",
+        "0216aa38-9c16-4d50-bcea-3dc02d6dd149"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "a573897d-bc7e-46d8-aa80-9fa24022b0c9",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "6ee475a9-1764-420f-849f-439a095bad21"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "68c7a0d9-69e6-478b-9196-bf975d1f5c94",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "5340f8c6-6a40-41a6-88d3-e2e2d4aeb97b",
+        "a573897d-bc7e-46d8-aa80-9fa24022b0c9"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "043b0f19-a339-4bd7-a55c-998f470a5ba6",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "44413eb3-9c97-4cab-a5a4-f8c4187a9773",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "8a71b907-dafa-4d8c-8b42-2a9a37584a2a",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "043b0f19-a339-4bd7-a55c-998f470a5ba6"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "bc64cd36-315c-4bba-b048-6d769600f338",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "eb1e7386-5732-4407-9cf3-d0efedae061c",
+        "23e74c2c-962d-445e-9ef2-3837e547dfbe"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "e78364cd-4927-4e05-8635-08552bb93233",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "bc64cd36-315c-4bba-b048-6d769600f338"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "5e589bdd-7769-497a-bc3a-ee25ef364ecc",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "1b6c9ac5-8388-40c1-ab81-821c644e67aa",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "3b197c76-e9c5-4431-b91f-3892689fe163",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "5e589bdd-7769-497a-bc3a-ee25ef364ecc"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "08cb90ec-fd7c-4265-9325-c3e4c78e7a36",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "8cfae804-0525-43c0-955b-1be93281a078",
+        "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "a727a79f-8150-4699-b4f3-2e56fa4f2381",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "08cb90ec-fd7c-4265-9325-c3e4c78e7a36"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "7dac9b72-0275-4417-a23d-8ac7a4b64fd0",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "0df1e392-ded8-4e81-a062-928a79188f2f",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "8eed673a-ae54-47c4-b382-499fb260b45a",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "7dac9b72-0275-4417-a23d-8ac7a4b64fd0"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "7220b0cb-cabf-4e0a-aed6-e12354156754",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "dfd43313-07ec-4e92-a47f-672841670d97",
+        "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "cf13682b-1027-42d9-8404-1b9f6f54825d",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "7220b0cb-cabf-4e0a-aed6-e12354156754"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "9de8aecd-6616-486b-ac31-4eb3092dcd89",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "34e3290d-73b3-490c-b005-1992a5d706de",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "c9d05dcb-124c-4c8c-ab1f-5ecfeca8f890",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "9de8aecd-6616-486b-ac31-4eb3092dcd89"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "59999bdc-0d97-4fa6-8ac9-668bc4b511bc",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "55e8a269-0b1e-4817-a072-30561cde053f",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "7c2355c1-6393-473a-84f2-b6508fc3ddba",
+        "59999bdc-0d97-4fa6-8ac9-668bc4b511bc"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "2ff277c3-d181-49ef-b353-60468b145662",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "3288674d-f839-4016-9a48-874c5e624353"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "55932879-3dd1-4f61-88c6-feca998b1c98",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "e1281cff-171a-4489-b1be-3bb952ef4410",
+        "2ff277c3-d181-49ef-b353-60468b145662"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "2f4d8ae2-1615-4b65-b980-f3f13948ad26",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "1a5d1d48-25ca-401d-93c4-4c4d2c962077"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "18091a68-7fa7-40bf-b7e7-2b574f8686e3",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "5340f8c6-6a40-41a6-88d3-e2e2d4aeb97b",
+        "2f4d8ae2-1615-4b65-b980-f3f13948ad26"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "f992b1ab-2450-495e-8802-e03729edc678",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "44413eb3-9c97-4cab-a5a4-f8c4187a9773",
+        "f78dd342-7c1f-4809-9fe0-312d4437e430"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "8a20beb2-885e-455b-9484-aff1e3bd6b43",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "f992b1ab-2450-495e-8802-e03729edc678"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "daa7c05c-e2c9-4bcf-8e57-b17dd7bdca4f",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "eb1e7386-5732-4407-9cf3-d0efedae061c",
+        "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "457624ef-1453-4a11-b40b-0de9945aa975",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "daa7c05c-e2c9-4bcf-8e57-b17dd7bdca4f"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "b9ed943b-974e-497a-bf5d-2438f148a8ba",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "1b6c9ac5-8388-40c1-ab81-821c644e67aa",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "64352f10-4dcd-478f-9c1f-09a7dae1dd31",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "b9ed943b-974e-497a-bf5d-2438f148a8ba"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "377358f9-5a90-415b-874a-7ece1887f392",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "8cfae804-0525-43c0-955b-1be93281a078",
+        "f78dd342-7c1f-4809-9fe0-312d4437e430"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "fcaa4873-6c42-4e0f-8d79-d01d88256d1d",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "377358f9-5a90-415b-874a-7ece1887f392"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1f036b0e-86b6-4805-bdc1-e1ea2c74a8c6",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "0df1e392-ded8-4e81-a062-928a79188f2f",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "5e82d347-0344-45a2-a2c4-1d9dbf873eb7",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "1f036b0e-86b6-4805-bdc1-e1ea2c74a8c6"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "9fab0c9e-0a99-468c-92e3-ab402966febf",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "dfd43313-07ec-4e92-a47f-672841670d97",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "2c980421-0c17-43ff-8b85-0b2feb6b9bd4",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "9fab0c9e-0a99-468c-92e3-ab402966febf"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "9ef00fad-8da7-40a4-8b06-60abc994bdcb",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "34e3290d-73b3-490c-b005-1992a5d706de",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "ebed0d94-7a63-41ad-8609-418dd59b3713",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "9ef00fad-8da7-40a4-8b06-60abc994bdcb"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "8a1d7655-9333-4710-a517-0b41229cf217",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "f89e5736-d4f8-443b-8f8f-6eb1f85fb9d7",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "7c2355c1-6393-473a-84f2-b6508fc3ddba",
+        "8a1d7655-9333-4710-a517-0b41229cf217"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "f3321367-5280-43ea-946f-1fad9de3f6c3",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "1b6c9ac5-8388-40c1-ab81-821c644e67aa"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "b13d0691-1fc6-4e21-ba9b-fc3b478fb8fb",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "e1281cff-171a-4489-b1be-3bb952ef4410",
+        "f3321367-5280-43ea-946f-1fad9de3f6c3"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1f38f9d9-3c0b-4848-b47e-24ad566aa2b0",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "a6eae38e-e1f7-435c-9460-8b69b2dfebe8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "47285575-56e7-4faa-ba5e-b8e589734828",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "5340f8c6-6a40-41a6-88d3-e2e2d4aeb97b",
+        "1f38f9d9-3c0b-4848-b47e-24ad566aa2b0"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "45755eea-e4c3-44a0-bec0-870bf0c673b3",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "44413eb3-9c97-4cab-a5a4-f8c4187a9773",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "714eb30f-6d4b-40ff-a163-cd286369d016",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "45755eea-e4c3-44a0-bec0-870bf0c673b3"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "fefc6ce7-89d3-4ab6-a7eb-be0b76abe494",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "eb1e7386-5732-4407-9cf3-d0efedae061c",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "af807219-2061-4284-a093-72361d422fe5",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "fefc6ce7-89d3-4ab6-a7eb-be0b76abe494"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "52e49426-1f70-4f86-9d8d-2b27a9fd62c2",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "1b6c9ac5-8388-40c1-ab81-821c644e67aa",
+        "f78dd342-7c1f-4809-9fe0-312d4437e430"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "e802097b-46ef-4d8e-8f05-5e0f2328e8fc",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "52e49426-1f70-4f86-9d8d-2b27a9fd62c2"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1ca23bad-82eb-49b5-b3d9-9b34f7bbf9d1",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "8cfae804-0525-43c0-955b-1be93281a078",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "3690f5a5-2c71-4a0d-b6bb-cdc286ece355",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "1ca23bad-82eb-49b5-b3d9-9b34f7bbf9d1"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "346ff6ca-83b9-483f-bfee-024af11537c5",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "0df1e392-ded8-4e81-a062-928a79188f2f",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "36c373d4-84b5-4ed6-9542-c07580665029",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "346ff6ca-83b9-483f-bfee-024af11537c5"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "4aecd548-1aff-4978-8a5f-d4f7b12092b1",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "dfd43313-07ec-4e92-a47f-672841670d97",
+        "23e74c2c-962d-445e-9ef2-3837e547dfbe"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "12964653-e564-4586-a711-c729cebb32d4",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "4aecd548-1aff-4978-8a5f-d4f7b12092b1"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "51327684-94d1-49a1-8977-173d15c692fb",
+      "type": "ListLink",
+      "outgoingSet": [
+        "5c2d7769-4f7a-4e6e-be54-d0af3ff95d8c",
+        "34e3290d-73b3-490c-b005-1992a5d706de",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "b6f81e2d-e8fd-4a8c-8775-07ee0a5e3774",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "51327684-94d1-49a1-8977-173d15c692fb"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "776e29b1-4dac-47c9-ae51-bf7af8af3c3f",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "c39483dd-84e1-4fa6-970c-9b9fc47c4a07",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "7c2355c1-6393-473a-84f2-b6508fc3ddba",
+        "776e29b1-4dac-47c9-ae51-bf7af8af3c3f"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "5cf73c32-b9a3-46a6-9e96-beceb668c14e",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "44413eb3-9c97-4cab-a5a4-f8c4187a9773"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "b18b4b1b-b25f-4613-b47f-6f7c7fb22899",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "e1281cff-171a-4489-b1be-3bb952ef4410",
+        "5cf73c32-b9a3-46a6-9e96-beceb668c14e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "2053e8f9-f89f-4f2f-aee7-160568c11a52",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "fb30eb68-efe0-4131-84d7-d2d040f8e1a4"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "4e81a98d-e497-4b08-a5c4-08df5f1a4238",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "5340f8c6-6a40-41a6-88d3-e2e2d4aeb97b",
+        "2053e8f9-f89f-4f2f-aee7-160568c11a52"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "ead3d7e9-669f-4100-a467-a478b5bb1109",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "44413eb3-9c97-4cab-a5a4-f8c4187a9773",
+        "23e74c2c-962d-445e-9ef2-3837e547dfbe"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "2c846031-39d2-40fd-a94e-ee9001ab952b",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "ead3d7e9-669f-4100-a467-a478b5bb1109"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "459b106e-9938-4772-9b8d-122f79aa1817",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "eb1e7386-5732-4407-9cf3-d0efedae061c",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1c1ce146-c71c-4ee3-ab70-c1df475a3616",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "459b106e-9938-4772-9b8d-122f79aa1817"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "fe8a3748-e32b-4236-b318-0e7b594bd981",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "1b6c9ac5-8388-40c1-ab81-821c644e67aa",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "d2710ecd-0ab4-4c1e-90e1-ac80a3887960",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "fe8a3748-e32b-4236-b318-0e7b594bd981"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "3549973b-396c-471a-a178-ae46fd33a9d6",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "8cfae804-0525-43c0-955b-1be93281a078",
+        "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "e1f87343-b6df-4978-84fa-33b1d6d603bd",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "3549973b-396c-471a-a178-ae46fd33a9d6"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "89a18ceb-ff69-423a-b7fb-89ad14546ace",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "0df1e392-ded8-4e81-a062-928a79188f2f",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "05504b95-c25d-44c2-aac6-389cd6820a59",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "89a18ceb-ff69-423a-b7fb-89ad14546ace"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "11fd23a4-1dc9-451e-977d-9434b7a10182",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "dfd43313-07ec-4e92-a47f-672841670d97",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "8a06bdf8-e4ea-4de3-9b08-58df86b8e3cb",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "11fd23a4-1dc9-451e-977d-9434b7a10182"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "c156a64c-f117-48de-a2e6-4102ee46ac2c",
+      "type": "ListLink",
+      "outgoingSet": [
+        "b8b17e25-9d6b-41e0-b70f-576179a993df",
+        "34e3290d-73b3-490c-b005-1992a5d706de",
+        "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "19fe5814-c678-4ede-85ad-64c9819e6374",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "c156a64c-f117-48de-a2e6-4102ee46ac2c"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1f28883b-f0be-4d83-a0c3-71a52662c76a",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "44fd7ef4-88c6-4889-9d9b-a636f9ea1ebf",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "7c2355c1-6393-473a-84f2-b6508fc3ddba",
+        "1f28883b-f0be-4d83-a0c3-71a52662c76a"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1f96b84e-7ae8-48d2-87ba-d055f12bccd0",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "eb1e7386-5732-4407-9cf3-d0efedae061c"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "73d2569a-8843-4f59-ab50-63dcc7456973",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "e1281cff-171a-4489-b1be-3bb952ef4410",
+        "1f96b84e-7ae8-48d2-87ba-d055f12bccd0"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1a50eaa5-e90b-4b78-bc5e-37985b455876",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "6ee475a9-1764-420f-849f-439a095bad21"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "1ab3b715-84f6-450e-8d18-ee0330eb6c76",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "5340f8c6-6a40-41a6-88d3-e2e2d4aeb97b",
+        "1a50eaa5-e90b-4b78-bc5e-37985b455876"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "5b9f6a8d-ae3e-4f9f-96c7-7f7abd823f37",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "44413eb3-9c97-4cab-a5a4-f8c4187a9773",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "b4e3e6fa-31a5-4d9a-be65-2d7bc84253d0",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "5b9f6a8d-ae3e-4f9f-96c7-7f7abd823f37"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "0fd871dc-e166-441f-a30b-8b8bdd3b2329",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "eb1e7386-5732-4407-9cf3-d0efedae061c",
+        "23e74c2c-962d-445e-9ef2-3837e547dfbe"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "8a25cedb-0080-401d-8619-b656e76b56a2",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "0fd871dc-e166-441f-a30b-8b8bdd3b2329"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "e6df5f38-c2c2-4fc1-849b-4e5091191fb5",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "1b6c9ac5-8388-40c1-ab81-821c644e67aa",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "156e26aa-6426-413e-8d17-d1a0f265deb7",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "e6df5f38-c2c2-4fc1-849b-4e5091191fb5"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "70b37ce5-2675-4902-a50e-6244c6fc28fd",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "8cfae804-0525-43c0-955b-1be93281a078",
+        "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "cf66a371-6e0a-43d0-ae34-4231a5826a7d",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "70b37ce5-2675-4902-a50e-6244c6fc28fd"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "c0259447-99c4-47df-a111-44171238b683",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "0df1e392-ded8-4e81-a062-928a79188f2f",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "f40d3bc7-ceab-4c56-8189-2189677e941c",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "c0259447-99c4-47df-a111-44171238b683"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "6433896a-174b-4ebf-ad61-44804d0415ec",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "dfd43313-07ec-4e92-a47f-672841670d97",
+        "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "67b8cbf2-d360-4fab-bc10-441c77c5697a",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "6433896a-174b-4ebf-ad61-44804d0415ec"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "198e58c2-a025-47c4-b7f3-c5c3c3e5821a",
+      "type": "ListLink",
+      "outgoingSet": [
+        "3c2d3d97-f515-4f52-8760-0389fcf7c2c8",
+        "34e3290d-73b3-490c-b005-1992a5d706de",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "b74d8190-14cb-4332-b6ae-fba5fdd29006",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "198e58c2-a025-47c4-b7f3-c5c3c3e5821a"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "2fd6b94b-6fb8-460a-8d6d-11d69999e4ab",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "6c8446bc-0128-4ff3-8fba-ca67431c2f36",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "7c2355c1-6393-473a-84f2-b6508fc3ddba",
+        "2fd6b94b-6fb8-460a-8d6d-11d69999e4ab"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "aa41dc35-6ec3-40d1-a9ce-bfcb3cec6f49",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "3288674d-f839-4016-9a48-874c5e624353"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "5d560d86-112b-4b58-87c0-2c6f55b763e3",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "e1281cff-171a-4489-b1be-3bb952ef4410",
+        "aa41dc35-6ec3-40d1-a9ce-bfcb3cec6f49"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "e36472d4-e3b1-4e94-84c6-e4b4e67a5476",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "1a5d1d48-25ca-401d-93c4-4c4d2c962077"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "3e6d5f98-42f6-478e-832c-3168c3276ad9",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "5340f8c6-6a40-41a6-88d3-e2e2d4aeb97b",
+        "e36472d4-e3b1-4e94-84c6-e4b4e67a5476"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "054b7929-cbdf-45e3-83f7-4327ee736cea",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "44413eb3-9c97-4cab-a5a4-f8c4187a9773",
+        "f78dd342-7c1f-4809-9fe0-312d4437e430"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "76c9473d-48b9-473a-a600-ebeef6e38eb3",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "054b7929-cbdf-45e3-83f7-4327ee736cea"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "d9d74edc-f3f3-427a-a6f7-4ee55ecc2359",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "eb1e7386-5732-4407-9cf3-d0efedae061c",
+        "ce6d6a15-a7a5-4dc8-9f3f-1e44409eb8f8"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "697f984a-c167-40ef-b7de-e1b2762b49a8",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "d9d74edc-f3f3-427a-a6f7-4ee55ecc2359"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "6a0d26dc-abd4-49bf-b500-8abc6d8d2874",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "1b6c9ac5-8388-40c1-ab81-821c644e67aa",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "5158f7aa-3108-46f2-92da-a251a35d5a78",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "6a0d26dc-abd4-49bf-b500-8abc6d8d2874"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "b85d64b4-feb4-46af-a968-65ec2743d673",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "8cfae804-0525-43c0-955b-1be93281a078",
+        "f78dd342-7c1f-4809-9fe0-312d4437e430"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "d2cd8e07-fd35-47db-8b7c-c50a0ff70f1e",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "b85d64b4-feb4-46af-a968-65ec2743d673"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "55d79c04-fe08-4ccc-b571-e38a91566367",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "0df1e392-ded8-4e81-a062-928a79188f2f",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "18180264-0e25-49c4-8905-ef9b03fbece4",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "55d79c04-fe08-4ccc-b571-e38a91566367"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "e5e5e06a-a9f6-470d-b966-a5fc7fcb3cae",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "dfd43313-07ec-4e92-a47f-672841670d97",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "f9edcb9e-c896-4d1d-a43c-0a773555c885",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "e5e5e06a-a9f6-470d-b966-a5fc7fcb3cae"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "3fa8daba-b12d-4f8b-b955-20a92288c073",
+      "type": "ListLink",
+      "outgoingSet": [
+        "a161e635-310e-4c47-aba6-084d25816747",
+        "34e3290d-73b3-490c-b005-1992a5d706de",
+        "336541fe-9e8b-487b-854f-a8970fd8458e"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    },
+    {
+      "id": "64c23195-4a83-40a3-a01d-71365f8024f4",
+      "type": "EvaluationLink",
+      "outgoingSet": [
+        "adbb8d8a-c668-4c99-a020-a98fcbd3063a",
+        "3fa8daba-b12d-4f8b-b955-20a92288c073"
+      ],
+      "truthValue": {
+        "strength": 1,
+        "confidence": 1
+      },
+      "attentionValue": 0
+    }
+  ]
+}
